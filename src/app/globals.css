@@ -7,7 +7,6 @@
   --background-start-rgb: 214, 219, 220;
   --background-end-rgb: 255, 255, 255;
 }
-
 @media (prefers-color-scheme: dark) {
   :root {
     --foreground-rgb: 255, 255, 255;
@@ -15,7 +14,6 @@
     --background-end-rgb: 0, 0, 0;
   }
 }
-
 body {
   color: rgb(var(--foreground-rgb));
   background: linear-gradient(
@@ -25,3 +23,139 @@ body {
     )
     rgb(var(--background-start-rgb));
 }
+.fondo{
+  background-size: 100vw 100vh;
+}
+.container{
+  width:100vw;
+  height:100vh;
+  display: flex;
+  justify-content: center; /* Centrado horizontal */
+  align-items: center;     /* Centrado vertical */
+  min-height: 100vh;  
+  background:#000;
+}
+
+.per span {
+  font-size:70px;
+  opacity: 0;
+  animation: fadeIn 0.5s forwards;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+
+.button{
+  width:100vw;
+  color:red;
+  text-align:center
+}
+.button a{
+  text-decoration: none;
+  font-size: 1rem;
+  color: #111;
+}
+
+
+/* Estilo para el botón */
+.button button {
+  background-color: yellow; /* Fondo amarillo */
+  border: none; /* Sin bordes */
+  padding: 10px 20px; /* Ajusta el relleno según tu preferencia */
+  font-size: 18px; /* Tamaño de fuente */
+  cursor: pointer;
+  position: relative; /* Necesario para el resplandor */
+  border-radius: 20px; /* Esquinas redondeadas */
+  transition: background-color 0.3s ease-in-out; /* Transición suave para el color de fondo */
+}
+
+/* Estilo para el enlace dentro del botón */
+.button button a {
+  text-decoration: none; /* Elimina el subrayado del enlace */
+  color: inherit; /* Hereda el color del texto del botón */
+}
+
+/* Efecto de resplandor al pasar el cursor sobre el botón */
+.button button:hover {
+  background-color: orange; /* Cambia el color de fondo al pasar el mouse a naranja */
+  box-shadow: 0 0 10px yellow, 0 0 20px yellow, 0 0 30px yellow; /* Efecto de resplandor amarillo */
+}
+
+
+
+@keyframes slideIn {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+
+/*---------------------------*/
+
+.greetings {
+  font-size: 3.5rem;
+  font-weight: 900;
+  color: #000; /* Texto negro para contrastar con el fondo amarillo */
+  text-align: center;
+  text-transform: uppercase;
+}
+
+.greetings > span {
+  animation: glow 3s ease-in-out infinite;
+  margin: 0 5px;
+  text-shadow: 0 0 10px rgba(255,255,0,0.5);
+}
+
+@keyframes glow {
+  0%, 100% {
+    color: #000;
+    text-shadow: 0 0 10px #ff0;
+  }
+  50% {
+    color: #ff0;
+    text-shadow: 0 0 20px #000;
+  }
+}
+
+
+
+/*
+@keyframes glow {
+  0%, 100% {
+    color: #fff;
+    text-shadow: 0 0 12px #fbff00, 0 0 50px #fbff00, 0 0 100px #fbff00;
+  }
+  10%, 90% {
+    color: #696565;
+    text-shadow: none;
+  }
+}
+
+.greetings{
+  font-size: 60px;
+  font-weight: 900;
+}
+.greetings > span{
+  animation: glow 3s ease-in-out infinite;
+}
+/*
+.greetings > span:nth-child(2){
+  animation-delay: .2s ;
+}
+.greetings > span:nth-child(3){
+  animation-delay: .4s ;
+}
+.greetings > span:nth-child(4){
+  animation-delay: .6s;
+}
+.greetings > span:nth-child(5){
+  animation-delay: .8s;
+}*/
